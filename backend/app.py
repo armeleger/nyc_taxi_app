@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+import utils.http_session
+import utils.transport
+import utils.session
 import os
 from flask import Flask, jsonify, request
 from database import get_conn
